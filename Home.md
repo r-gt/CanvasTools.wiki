@@ -21,11 +21,11 @@ in all the files you will find
 ```
 var cvheight = 0;
 var cvwidth = 0;
-var cvborder = 0;
+var cvstyle = 0;
 ```
 cvheight = canvas height
 cvwidth = canvas width
-cvborder = canvas border width (in pixels and always red)
+cvstyle = canvas style(css)
 
 ## Using cvtools
 
