@@ -5,16 +5,10 @@
 ## Download
  download cvtools.js, cvtools_source.js or cvtools_essentials.js
 
-## Create a index.html and another js file(main.js for example)
+## Create a index.html
 write this in the html file
 ```
-<head>
-     </head>
-   <body>
 <script src="put_here_the_location_of_the_cvtools_file"></script>
-<script src="the_example_main.js" ></script>
-     </body>
-</html>
 ```
 ## Preparing the canvas
 in all the files you will find
